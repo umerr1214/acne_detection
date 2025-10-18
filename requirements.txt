@@ -1,0 +1,14 @@
+streamlit
+torch
+torchvision
+pillow
+opencv-python
+ultralytics
+streamlit-webrtc    # optional
+seaborn 
+tqdm
+sentence-transformers
+transformers
+faiss-cpu
+pandas
+ipython

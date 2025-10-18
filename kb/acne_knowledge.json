@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kb1",
+    "title": "Mild acne first-line",
+    "answer": "For mild acne, start with over-the-counter products containing benzoyl peroxide (2.5–5%) or salicylic acid (0.5–2%). Cleanse gently twice daily, avoid harsh scrubs, and moisturize with a non-comedogenic product. Introduce actives slowly (2–3x/week) to reduce irritation."
+  },
+  {
+    "id": "kb2",
+    "title": "When to see a dermatologist",
+    "answer": "If acne is severe, cystic, scarring, or not improving after 8–12 weeks of consistent OTC care, consult a dermatologist. Prescription options include topical retinoids, antibiotics, hormonal therapy, or isotretinoin in select cases."
+  },
+  {
+    "id": "kb3",
+    "title": "Lifestyle and triggers",
+    "answer": "Potential triggers include occlusive cosmetics, excessive touching of the face, and not removing makeup before sleep. Dietary factors may play a role for some (high glycemic load, skim milk). Manage stress and sleep well."
+  },
+  {
+    "id": "kb4",
+    "title": "Sensitive skin routine",
+    "answer": "For sensitive skin, use a gentle cleanser, a basic moisturizer, and a low-strength active (e.g., salicylic acid 0.5%). Patch test new products and avoid combining multiple actives at once."
+  },
+  {
+    "id": "kb5",
+    "title": "Sun protection",
+    "answer": "Use a broad-spectrum SPF 30+ daily. Sunscreens labeled 'non-comedogenic' are less likely to clog pores. Sun can reduce redness temporarily but worsens hyperpigmentation and irritation in the long run."
+  },
+  {
+    "id": "kb6",
+    "title": "Morning routine for acne-prone skin",
+    "answer": "A simple AM routine includes: (1) gentle cleanser, (2) lightweight moisturizer, and (3) non-comedogenic sunscreen SPF 30+. Avoid harsh actives in the morning to reduce sun sensitivity."
+  },
+  {
+    "id": "kb7",
+    "title": "Night routine for acne-prone skin",
+    "answer": "In the evening, cleanse thoroughly to remove oil and sunscreen. Apply acne treatment (benzoyl peroxide, salicylic acid, or a retinoid if prescribed). Follow with a light moisturizer to prevent dryness."
+  },
+  {
+    "id": "kb8",
+    "title": "Hormonal acne",
+    "answer": "Hormonal acne often appears along the jawline and chin, especially in adult women. Treatments may include oral contraceptives, spironolactone, or dermatologist-prescribed retinoids. OTC benzoyl peroxide and salicylic acid can help with flares."
+  },
+  {
+    "id": "kb9",
+    "title": "Diet and acne",
+    "answer": "Research suggests high-glycemic foods (white bread, sugary drinks) and skim milk may worsen acne in some people. A balanced diet with whole foods, lean protein, fruits, and vegetables supports overall skin health."
+  },
+  {
+    "id": "kb10",
+    "title": "Acne myths",
+    "answer": "Common myths: Chocolate does not directly cause acne, dirty skin is not the main cause, and toothpaste should not be used as spot treatment. Acne is influenced by oil production, clogged pores, bacteria, and inflammation."
+  },
+  {
+    "id": "kb11",
+    "title": "OTC vs prescription",
+    "answer": "OTC products often include benzoyl peroxide, salicylic acid, or adapalene (Differin). Prescription options from a dermatologist include stronger retinoids (tretinoin), antibiotics, hormonal therapy, and isotretinoin for severe cases."
+  },
+  {
+    "id": "kb12",
+    "title": "Teen vs adult acne",
+    "answer": "Teen acne is usually linked to hormonal changes and excess oil production, often on the forehead, nose, and chin. Adult acne often affects the jawline and can be more persistent, sometimes linked to stress or hormonal imbalance."
+  },
+  {
+    "id": "kb13",
+    "title": "Post-acne marks",
+    "answer": "Post-inflammatory hyperpigmentation (dark spots) can fade with sunscreen use, niacinamide, or dermatologist-prescribed treatments. Avoid picking acne to reduce scarring risk."
+  },
+  {
+    "id": "kb14",
+    "title": "When NOT to self-treat",
+    "answer": "Do not self-treat if acne is very painful, spreading quickly, leaving scars, or affecting your self-esteem severely. Seek medical help for cystic acne, large nodules, or if OTC care fails."
+  }
+]

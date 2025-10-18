@@ -1,0 +1,23 @@
+# Ignore dataset folder
+dataset/
+*/dataset/
+**/dataset/
+
+# Optional: ignore temporary files
+*.log
+*.tmp
+*.pyc
+__pycache__/
+.DS_Store
+.env
+
+# Optional: ignore build or output directories
+build/
+dist/
+outputs/
+
+# Ignore Python virtual environments
+venv/
+.venv/
+*/venv/
+*/.venv/
